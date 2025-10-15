@@ -1,0 +1,28 @@
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">CASOS DE ÉXITO</span>
+      <h2>PyMEs que ya están creciendo</h2>
+      <p>Conoce las historias de negocios como el tuyo</p>
+    </div>
+    
+    <div class="testimonials-grid">
+      @for (testimonial of testimonials; track testimonial.id) {
+        <div class="testimonial-card card">
+          <div class="quote-icon">"</div>
+          <p class="testimonial-text">{{ testimonial.text }}</p>
+          <div class="testimonial-author">
+            <div class="author-avatar" [style.background-color]="testimonial.color">
+              {{ testimonial.initials }}
+            </div>
+            <div class="author-info">
+              <strong>{{ testimonial.name }}</strong>
+              <span>{{ testimonial.business }}</span>
+            </div>
+          </div>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+

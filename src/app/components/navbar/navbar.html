@@ -1,0 +1,29 @@
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar-content">
+      <div class="logo">
+        <a href="#home" (click)="scrollToSection($event, 'home')">
+          <span class="logo-icon">🚀</span>
+          <span class="logo-text">PyME<span class="logo-accent">Pro</span></span>
+        </a>
+      </div>
+      
+      <button class="mobile-menu-btn" (click)="toggleMenu()" [class.active]="isMenuOpen()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      
+      <ul class="nav-menu" [class.active]="isMenuOpen()">
+        <li><a href="#benefits" (click)="scrollToSection($event, 'benefits')">Beneficios</a></li>
+        <li><a href="#solutions" (click)="scrollToSection($event, 'solutions')">Soluciones</a></li>
+        <li><a href="#pricing" (click)="scrollToSection($event, 'pricing')">Precios</a></li>
+        <li><a href="#testimonials" (click)="scrollToSection($event, 'testimonials')">Testimonios</a></li>
+        <li class="cta-nav">
+          <a href="#pricing" class="btn btn-primary" (click)="scrollToSection($event, 'pricing')">Empezar gratis</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+

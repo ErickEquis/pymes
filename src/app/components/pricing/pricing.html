@@ -1,0 +1,41 @@
+<section class="pricing" id="pricing">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">PLANES Y PRECIOS</span>
+      <h2>Elige el plan perfecto para ti</h2>
+      <p>Todos los planes incluyen 30 días de prueba gratis. Sin tarjeta de crédito.</p>
+    </div>
+    
+    <div class="pricing-grid">
+      @for (plan of plans; track plan.id) {
+        <div class="pricing-card card" [class.popular]="plan.popular">
+          @if (plan.popular) {
+            <div class="popular-badge">Más popular</div>
+          }
+          <h3>{{ plan.name }}</h3>
+          <div class="price">
+            <span class="amount">{{ plan.price }}</span>
+            <span class="period">{{ plan.period }}</span>
+          </div>
+          <p class="plan-description">{{ plan.description }}</p>
+          <ul class="plan-features">
+            @for (feature of plan.features; track feature) {
+              <li>
+                <span class="check">✓</span>
+                {{ feature }}
+              </li>
+            }
+          </ul>
+          <button class="btn" [class.btn-primary]="plan.popular" [class.btn-outline]="!plan.popular">
+            Comenzar gratis
+          </button>
+        </div>
+      }
+    </div>
+    
+    <p class="pricing-note">
+      💡 Todos los precios en pesos mexicanos + IVA. Cancela cuando quieras.
+    </p>
+  </div>
+</section>
+

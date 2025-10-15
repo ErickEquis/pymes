@@ -1,0 +1,71 @@
+.cta {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: white;
+  padding: var(--spacing-3xl) 0;
+
+  .cta-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+
+    h2 {
+      color: white;
+      font-size: clamp(2rem, 5vw, 3rem);
+      margin-bottom: var(--spacing-md);
+    }
+
+    p {
+      font-size: 1.25rem;
+      color: rgba(255, 255, 255, 0.9);
+      margin-bottom: var(--spacing-xl);
+    }
+
+    .cta-buttons {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: var(--spacing-md);
+
+      .btn-outline {
+        background-color: white;
+        color: var(--primary-color);
+        border-color: white;
+
+        &:hover {
+          background-color: rgba(255, 255, 255, 0.9);
+        }
+      }
+
+      .btn-primary {
+        background: white;
+        color: var(--primary-color);
+
+        &:hover {
+          background: rgba(255, 255, 255, 0.9);
+        }
+      }
+    }
+
+    .cta-note {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.8);
+      margin: 0;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .cta {
+    .cta-content {
+      .cta-buttons {
+        flex-direction: column;
+
+        .btn {
+          width: 100%;
+        }
+      }
+    }
+  }
+}
+

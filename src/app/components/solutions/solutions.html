@@ -1,0 +1,29 @@
+<section class="solutions" id="solutions">
+  <div class="container">
+    <div class="section-header">
+      <span class="section-subtitle">NUESTRAS SOLUCIONES</span>
+      <h2>Todo en un solo lugar</h2>
+      <p>Herramientas poderosas pero simples para hacer crecer tu negocio</p>
+    </div>
+    
+    <div class="solutions-grid">
+      @for (solution of solutions; track solution.id) {
+        <div class="solution-card card">
+          <div class="solution-header" [style.color]="solution.color">
+            <div class="solution-icon">{{ solution.icon }}</div>
+            <h3>{{ solution.title }}</h3>
+          </div>
+          <ul class="solution-features">
+            @for (feature of solution.features; track feature) {
+              <li>
+                <span class="check-icon">✓</span>
+                {{ feature }}
+              </li>
+            }
+          </ul>
+        </div>
+      }
+    </div>
+  </div>
+</section>
+

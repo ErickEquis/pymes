@@ -1,0 +1,39 @@
+.benefits {
+  background-color: var(--bg-secondary);
+
+  .benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+  }
+
+  .benefit-card {
+    text-align: center;
+
+    .benefit-icon {
+      font-size: 3.5rem;
+      margin-bottom: var(--spacing-md);
+    }
+
+    h3 {
+      font-size: 1.375rem;
+      color: var(--text-primary);
+      margin-bottom: var(--spacing-sm);
+    }
+
+    p {
+      color: var(--text-secondary);
+      margin: 0;
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits {
+    .benefits-grid {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+  }
+}
+
